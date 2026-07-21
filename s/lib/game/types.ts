@@ -1,6 +1,7 @@
 
-export type GState = (
-	| {phase: "play", start: number}
-	| {phase: "game_over", clocktime: number}
-)
+export type GState = {
+	phase: "play" | "game_over"
+	hz: number
+	ticks: number
+}
 

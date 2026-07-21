@@ -1,11 +1,9 @@
 
 import {XyArray} from "@benev/math"
+import {GState} from "./types.js"
 
 export type GComponents = {
-	state: {
-		phase: "play" | "game_over"
-		clock: number
-	}
+	state: GState
 	position: XyArray
 	velocity: XyArray
 	physical: true

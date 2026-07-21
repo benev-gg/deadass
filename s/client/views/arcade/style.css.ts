@@ -11,5 +11,17 @@ export default css`@layer app {
 	height: 100%;
 }
 
+p {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	left: 0;
+	padding: 0.5em;
+	text-align: center;
+
+	font-size: 2em;
+	font-family: monospace;
+}
+
 }`
 
