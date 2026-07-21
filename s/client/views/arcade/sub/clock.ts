@@ -11,10 +11,15 @@ export const Clock = light(($state: Signal<GState>) => {
 	const minutes = String(Math.floor(ms / 60_000)).padStart(2, "0")
 	const seconds = String(Math.floor(ms / 1000) % 60).padStart(2, "0")
 	const milliseconds = String(ms % 1000).padStart(3, "0")
-	const clock = `${minutes}:${seconds}.${milliseconds}`
+
+	const clockBig = `${minutes}:${seconds}`
+	const clockSmall = `.${milliseconds}`
 	
 	return html`
-		<p class=clock>${clock}</p>
+		<p class=clock inert>
+			<span>${clockBig}</span>
+			<small>${clockSmall}</small>
+		</p>
 	`
 })
 

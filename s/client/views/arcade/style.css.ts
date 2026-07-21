@@ -11,7 +11,7 @@ export default css`@layer app {
 	height: 100%;
 }
 
-p {
+.clock {
 	position: absolute;
 	bottom: 0;
 	right: 0;
@@ -21,6 +21,15 @@ p {
 
 	font-size: 2em;
 	font-family: monospace;
+
+	display: flex;
+	justify-content: center;
+	align-items: baseline;
+
+	small {
+		opacity: 0.5;
+		font-size: 0.6em;
+	}
 }
 
 }`
