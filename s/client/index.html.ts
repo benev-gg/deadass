@@ -45,11 +45,7 @@ export default template(import.meta.url, async orb => html`
 				<a href="https://benev.gg/">benev.gg</a>
 			</benev-header>
 
-			<benev-loader>
-				<main>
-					<h1>deadass.</h1>
-				</main>
-			</benev-loader>
+			<arcade-view></arcade-view>
 		</body>
 	</html>
 `)

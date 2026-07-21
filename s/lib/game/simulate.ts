@@ -8,9 +8,13 @@ export const makeSimulateFn = (context: Context) => consolidate(context, {
 	physics: _context => () => {},
 	death: _context => () => {},
 	spawn_baddies: _context => () => {},
-	update_game_state: ({$phase, $clock}) => () => {
-		if ($phase() === "play")
-			$clock($clock() + context.dt)
+	update_game_state: ({entities, change, dt}) => () => {
+		for (const [id, {state}] of entities.select("state")) {
+			if (state.phase === "play") {
+				const clock = state.clock + dt
+				change.set(id, {state: {...state, clock}})
+			}
+		}
 	},
 })
 

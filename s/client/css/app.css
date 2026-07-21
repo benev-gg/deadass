@@ -1,5 +1,12 @@
 
 @layer app {
 
+benev-header {
+	position: absolute;
+	inset: 0;
+	bottom: unset;
+	z-index: 1;
+}
+
 }
 
