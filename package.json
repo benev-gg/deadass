@@ -1,0 +1,52 @@
+{
+	"name": "@benev/deadass",
+	"version": "0.1.0-0",
+	"description": "a super tiny game",
+	"license": "MIT",
+	"type": "module",
+	"main": "./x/index.js",
+	"files": [
+		"x",
+		"s"
+	],
+	"scripts": {
+		"link": "npm link ../tact ../math ../archimedes ../web",
+		"build": "rm -rf x && mkdir x x/client && ln -s ../../assets x/client/assets && tsc && scute --in=s/client --out=x/client -v",
+		"dev": "octo 'tsc -w' 'node --watch x/test.js' 'scute --in=s/client --out=x/client --also-watch=node_modules,x/lib -vw' 'hottie x/client --debounce=700'",
+		"test": "node x/test.js",
+		"count": "find s -path '*/_archive' -prune -o -name '*.ts' -exec wc -l {} +"
+	},
+	"allowScripts": {
+		"esbuild@0.28.1": true,
+		"classic-level@3.0.0": true
+	},
+	"dependencies": {
+		"@benev/archimedes": "^0.1.0-7",
+		"@benev/math": "^0.3.4",
+		"@benev/tact": "^0.2.0",
+		"@e280/shiny": "^0.1.0-22",
+		"@e280/sly": "^0.4.2",
+		"@e280/strata": "^0.4.2",
+		"@e280/stz": "^0.3.3",
+		"lit": "^3.3.3"
+	},
+	"devDependencies": {
+		"@e280/hottie": "^0.1.1",
+		"@e280/octo": "^0.1.1",
+		"@e280/science": "^0.1.11",
+		"@e280/scute": "^0.5.0",
+		"typescript": "^7.0.2"
+	},
+	"author": "Chase Moskal <chasemoskal@gmail.com>",
+	"homepage": "https://github.com/benev-gg/deadass#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/benev-gg/deadass.git"
+	},
+	"bugs": {
+		"url": "https://github.com/benev-gg/deadass/issues"
+	},
+	"keywords": [
+		"web game"
+	]
+}
