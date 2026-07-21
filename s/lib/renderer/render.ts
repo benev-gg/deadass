@@ -1,8 +1,8 @@
 
 import {consolidate} from "@benev/archimedes"
-import {Renderer} from "./renderer.js"
+import {Realm} from "./realm.js"
 
-export const makeRendFn = (renderer: Renderer) => consolidate(renderer, {
+export const makeRenderFn = (renderer: Realm) => consolidate(renderer, {
 	render_something: () => () => {
 		for (const [, {state}] of renderer.entities.select("state"))
 			renderer.$state(state)
